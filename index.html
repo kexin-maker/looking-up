@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Looking Up: City Ceilings from a Stroller&rsquo;s Perspective</title>
+<meta name="description" content="An alien-perspective photo series on Guangzhou's ceilings, seen from a stroller.">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+SC:wght@300;400&family=Noto+Serif+SC:wght@400;500&family=Noto+Serif+JP:wght@400;500&display=swap">
+<style>
+:root{
+  --paper:#f3f0ea; --paper2:#eae5dc; --ink:#2f3a4a; --ink2:#5d6773;
+  --line:#d8d1c5; --amber:#dfa860;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:"Noto Sans SC","Noto Sans JP","Hiragino Sans","PingFang SC","Helvetica Neue",Arial,sans-serif;
+  font-weight:300; line-height:1.75; -webkit-font-smoothing:antialiased;
+}
+img{display:block; max-width:100%; height:auto}
+a{color:inherit; text-decoration:none}
+.serif{font-family:"Cormorant Garamond","Noto Serif SC","Noto Serif JP","Times New Roman",serif}
+.jp{font-family:"Noto Serif SC","Noto Serif JP","Hiragino Mincho ProN","Songti SC",serif}
+.wrap{width:min(1180px,calc(100% - 48px)); margin:0 auto}
+
+header.nav{position:sticky; top:0; z-index:50; background:rgba(243,240,234,.88);
+  backdrop-filter:saturate(140%) blur(10px); border-bottom:1px solid var(--line)}
+.nav-in{display:flex; align-items:center; gap:14px; height:66px}
+.brand{display:flex; align-items:center; gap:11px; min-width:0}
+.brand img{width:34px; height:34px; border-radius:8px; box-shadow:0 1px 4px rgba(47,58,74,.12)}
+.brand span{display:block; line-height:1.15}
+.brand b{font-weight:500; font-size:13.5px; letter-spacing:.02em}
+.brand i{display:block; font-style:normal; font-size:10.5px; color:var(--ink2); letter-spacing:.12em; text-transform:uppercase}
+.nav-links{margin-left:auto; display:flex; align-items:center; gap:22px; font-size:12.5px; letter-spacing:.06em; color:var(--ink2)}
+.nav-links a:hover{color:var(--ink)}
+.nav-tag{font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--amber); border:1px solid var(--line); border-radius:999px; padding:4px 10px}
+
+.hero{padding:86px 0 56px; border-bottom:1px solid var(--line); overflow:hidden}
+.hero-grid{display:grid; grid-template-columns:minmax(0,1fr) 316px; gap:56px; align-items:start}
+.hero-logo{display:flex; align-items:center; gap:13px; margin-bottom:30px}
+.hero-logo img{width:58px; height:58px; border-radius:12px; box-shadow:0 8px 22px rgba(47,58,74,.10)}
+.hero-logo b{display:block; font-weight:500; font-size:15px; letter-spacing:.02em; line-height:1.3}
+.hero-logo i{display:block; font-style:normal; font-size:9.5px; letter-spacing:.24em; text-transform:uppercase; color:#8f8778; margin-top:4px}
+.hero-side{padding-top:4px}
+.hero-art{width:100%; height:auto; display:block}
+.side-cap{margin:16px 0 0; font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:#9c9484; text-align:center}
+@media(max-width:1080px){.hero-grid{grid-template-columns:minmax(0,1fr) 250px; gap:34px}}
+@media(max-width:920px){.hero-grid{grid-template-columns:1fr; gap:0} .hero-side{display:none} .hero-logo{display:none}}
+.hero .kicker{font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--ink2)}
+.hero h1{margin:18px 0 0; font-weight:400; font-size:clamp(32px,4.7vw,60px); line-height:1.04; letter-spacing:-.015em}
+.hero h1 em{font-style:italic; color:var(--ink)}
+.hero h2.jp{margin:16px 0 0; font-weight:400; font-size:clamp(15px,2.1vw,23px); line-height:1.6; letter-spacing:.04em; color:var(--ink2)}
+.hero .rule{height:1px; background:var(--line); margin:34px 0 26px; max-width:760px}
+.lead{max-width:660px; font-size:15.5px; color:#3b4654}
+.lead p{margin:0 0 14px}
+.meta-row{display:flex; flex-wrap:wrap; gap:26px 44px; margin-top:30px; font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink2)}
+.meta-row b{display:block; margin-top:5px; font-weight:400; font-size:13px; letter-spacing:.04em; text-transform:none; color:var(--ink)}
+
+.section-head{display:flex; align-items:baseline; gap:16px; padding:44px 0 22px}
+.section-head h3{margin:0; font-weight:400; font-size:13px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink2)}
+.section-head .count{margin-left:auto; font-size:11px; letter-spacing:.16em; color:var(--ink2); text-transform:uppercase}
+.grid{columns:3; column-gap:26px; padding-bottom:60px}
+@media(max-width:900px){.grid{columns:2; column-gap:18px}}
+@media(max-width:560px){.grid{columns:1}}
+.card{break-inside:avoid; margin:0 0 30px; display:block}
+.card .frame{position:relative; overflow:hidden; background:var(--paper2)}
+.card img{width:100%; transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.03)}
+.card .num{position:absolute; top:10px; left:10px; font-size:10.5px; letter-spacing:.12em;
+  background:rgba(255,255,255,.86); color:var(--ink); padding:3px 7px; border-radius:2px}
+.card .cap{display:flex; gap:8px; align-items:baseline; margin-top:10px; flex-wrap:wrap}
+.card .cap span{font-size:12.5px; color:#3b4654}
+.card .cap u{font-size:12px; color:#8d8577; text-decoration:none}
+.card .cap em{font-style:normal; font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink2); margin-left:auto; white-space:nowrap}
+
+.statement{border-top:1px solid var(--line); padding:64px 0 64px}
+.st-grid{display:grid; grid-template-columns:1fr 1.25fr; gap:56px}
+@media(max-width:860px){.st-grid{grid-template-columns:1fr; gap:32px}}
+.st-grid h3{margin:0; font-weight:400; font-size:clamp(24px,3.4vw,36px); line-height:1.2; letter-spacing:-.01em}
+.st-grid h3 i{font-style:italic}
+.st-body p{margin:0 0 16px; font-size:14.8px; color:#3b4654}
+.pull{font-size:clamp(19px,2.6vw,26px) !important; line-height:1.45; color:var(--ink) !important; margin:26px 0 !important}
+
+.account{border-top:1px solid var(--line); padding:64px 0 84px; background:var(--paper2)}
+.acc-grid{display:grid; grid-template-columns:1.1fr .9fr; gap:48px; align-items:center}
+@media(max-width:820px){.acc-grid{grid-template-columns:1fr}}
+.acc-logo{display:flex; gap:20px; align-items:center; margin-bottom:22px}
+.acc-logo img{width:88px; height:88px; border-radius:14px; box-shadow:0 6px 20px rgba(47,58,74,.12)}
+.acc-logo b{display:block; font-weight:500; font-size:17px; letter-spacing:.01em}
+.acc-logo span{font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--ink2)}
+.acc-text p{margin:0 0 12px; font-size:14px; color:#3b4654; max-width:460px}
+.acc-id{display:inline-flex; align-items:center; gap:10px; margin-top:8px; padding:9px 14px; border:1px solid var(--line);
+  border-radius:999px; background:#fff; font-size:13px; letter-spacing:.04em}
+.dot{width:7px;height:7px;border-radius:50%;background:#ff2e4d}
+.qr-card{background:#fff; border:1px solid var(--line); padding:22px 22px 18px; border-radius:6px; text-align:center; max-width:320px; margin-left:auto; box-shadow:0 10px 30px rgba(47,58,74,.06)}
+@media(max-width:820px){.qr-card{margin:0 auto}}
+.qr-card .scan{display:block; font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--ink2); margin-bottom:14px}
+.qr-card img{width:100%; max-width:220px; margin:0 auto; border-radius:3px}
+.qr-card .id{display:block; margin-top:14px; font-size:12.5px; letter-spacing:.03em}
+.qr-card .sid{display:block; margin-top:4px; font-size:10.5px; letter-spacing:.1em; color:var(--ink2)}
+
+.detail{display:none; padding:38px 0 80px}
+.detail.on{display:block}
+.d-top{display:flex; align-items:center; gap:16px; font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink2); margin-bottom:26px}
+.d-top a:hover{color:var(--ink)}
+.d-top .sp{margin-left:auto}
+.d-body{display:grid; grid-template-columns:1.5fr 1fr; gap:52px; align-items:start}
+@media(max-width:940px){.d-body{grid-template-columns:1fr; gap:28px}}
+.d-img{background:var(--paper2); margin:0}
+.d-txt{position:sticky; top:100px}
+@media(max-width:940px){.d-txt{position:static}}
+.d-no{font-size:11px; letter-spacing:.2em; color:var(--amber); text-transform:uppercase}
+.d-txt h2{margin:14px 0 2px; font-weight:400; font-size:clamp(25px,3.4vw,40px); line-height:1.1; letter-spacing:-.01em}
+.d-txt h2.zh{margin:4px 0 12px; font-size:clamp(16px,2vw,22px); line-height:1.35; color:#6c6457; letter-spacing:.02em; font-weight:400}
+.d-loc{margin:0 0 22px; font-size:12.5px; color:var(--ink2); letter-spacing:.06em}
+.d-txt p.obs{margin:0 0 10px; font-size:15px; color:#39434f}
+.d-txt p.obs-zh{margin:0 0 18px; font-size:14px; line-height:1.85; color:#6f6a60; padding-left:12px; border-left:2px solid var(--line)}
+.d-txt hr{border:0; border-top:1px solid var(--line); margin:26px 0}
+.dl{display:grid; grid-template-columns:88px 1fr; gap:8px 14px; margin:0; font-size:12px}
+.dl dt{color:var(--ink2); letter-spacing:.1em; text-transform:uppercase; font-size:10px; padding-top:2px}
+.dl dd{margin:0; letter-spacing:.02em}
+.pn{display:flex; gap:14px; margin-top:34px; border-top:1px solid var(--line); padding-top:18px; font-size:12px}
+.pn a{flex:1; padding:10px 12px; border:1px solid var(--line); border-radius:3px; background:#fff; letter-spacing:.04em}
+.pn a:hover{border-color:var(--ink2)}
+.pn a:last-child{text-align:right}
+.pn a small{display:block; font-size:9.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink2); margin-bottom:2px}
+
+footer{border-top:1px solid var(--line); padding:44px 0 54px; background:var(--paper)}
+.f-in{display:flex; flex-wrap:wrap; gap:28px; align-items:center}
+.f-in img.mark{width:40px;height:40px;border-radius:9px}
+.f-txt b{display:block; font-weight:500; font-size:13px}
+.f-txt span{font-size:11px; color:var(--ink2); letter-spacing:.06em}
+.f-right{margin-left:auto; display:flex; align-items:center; gap:16px}
+.f-right img{width:78px; height:78px; object-fit:contain; border:1px solid var(--line); border-radius:4px; background:#fff; padding:3px}
+.f-right .who{font-size:11px; letter-spacing:.08em; color:var(--ink2); text-align:right}
+.f-right .who b{display:block; color:var(--ink); font-weight:500; font-size:12px; letter-spacing:.04em}
+.fine{width:100%; margin-top:30px; padding-top:16px; border-top:1px solid var(--line); font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:#9a9384}
+.view{display:none}
+.view.on{display:block}
+
+@media(max-width:760px){
+  .wrap{width:calc(100% - 34px)}
+  .nav-in{height:58px; gap:10px}
+  .brand img{width:27px;height:27px}
+  .brand b{font-size:12px; white-space:nowrap}
+  .brand i{display:none}
+  .nav-links{gap:12px; font-size:11px; letter-spacing:.02em}
+  .nav-tag{display:none}
+  .hero{padding:48px 0 32px}
+  .hero .rule{margin:26px 0 20px}
+  .lead{font-size:14.5px}
+  .section-head{flex-wrap:wrap; gap:6px; padding:32px 0 18px}
+  .section-head .count{margin-left:0; width:100%; font-size:10px}
+  .grid{column-gap:0}
+  .card{margin-bottom:26px}
+  .card .cap em{margin-left:0}
+  .statement{padding:48px 0 56px}
+  .st-body p{font-size:14px}
+  .detail{padding:24px 0 60px}
+  .d-txt h2{font-size:25px}
+  .f-in{gap:18px}
+  .f-right{margin-left:0}
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#index">
+      <img src="assets/logo.png" alt="Project logo">
+      <span><b>Looking Up</b></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#index">Index</a>
+      <a href="#statement">Statement</a>
+      <a href="#account">Xiaohongshu</a>
+      <span class="nav-tag">Guangzhou</span>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="view on" id="index">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-main">
+      <div class="hero-logo">
+        <img src="assets/logo.png" alt="Project logo">
+        <span><b>Looking Up</b><i>City Ceilings &middot; Guangzhou</i></span>
+      </div>
+      <div class="kicker">Alien Perspective Project &nbsp;/&nbsp; 29 Frames &nbsp;/&nbsp; Guangzhou</div>
+      <h1 class="serif">Looking Up:<br><em>City Ceilings from a Stroller&rsquo;s Perspective</em></h1>
+      <h2 class="jp">ベビーカーの視点から見上げる、都市の天井</h2>
+      <div class="rule"></div>
+      <div class="lead">
+        <p>When we move through the city, our eyes usually look forward &mdash; streets, buildings, people. We rarely lift our eyes to the ceilings overhead. Yet for a baby sitting in a stroller, the ceiling is the most familiar view of all.</p>
+        <p>This series borrows that low, upward gaze of the stroller. It can also be read as the gaze of a visitor &mdash; an alien who has just arrived somewhere unfamiliar: no fixed preconceptions, simply taking in forms, rhythms and light as they are. Seen from this unfamiliar angle, ceilings we have long stopped noticing take on a visual charm of their own.</p>
+      </div>
+      <div class="meta-row">
+        <div>Perspective<b>An alien &mdash; and a baby in a stroller</b></div>
+        <div>Location<b>Guangzhou, CN</b></div>
+        <div>Period<b>17 &ndash; 18 Dec 2026</b></div>
+        <div>Frames<b>29 in this edit</b></div>
+      </div>
+      </div>
+      <aside class="hero-side">
+        <svg class="hero-art" viewBox="0 0 340 430" role="img" aria-label="A lit ceiling drawn as arcs and spotlights">
+          <defs>
+            <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#efcf9a" stop-opacity=".95"/>
+              <stop offset=".55" stop-color="#f0d3a2" stop-opacity=".35"/>
+              <stop offset="1" stop-color="#f0d3a2" stop-opacity="0"/>
+            </linearGradient>
+            <radialGradient id="lampGlow">
+              <stop offset="0" stop-color="#f7d9a4" stop-opacity=".95"/>
+              <stop offset="1" stop-color="#f7d9a4" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="fadeLine" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#d8d1c5" stop-opacity="0"/>
+              <stop offset=".5" stop-color="#cfc7b9" stop-opacity="1"/>
+              <stop offset="1" stop-color="#d8d1c5" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+
+          <g stroke="#d9d2c5" stroke-width="1" opacity=".55">
+            <line x1="0" y1="26" x2="340" y2="26"/>
+            <line x1="0" y1="58" x2="340" y2="58"/>
+            <line x1="0" y1="90" x2="340" y2="90"/>
+            <line x1="40" y1="0" x2="40" y2="104"/>
+            <line x1="130" y1="0" x2="130" y2="104"/>
+            <line x1="220" y1="0" x2="220" y2="104"/>
+            <line x1="310" y1="0" x2="310" y2="104"/>
+          </g>
+
+          <g fill="none" stroke="#cfc7b9" stroke-width="1">
+            <path d="M-140 430 A310 310 0 0 1 480 430" opacity=".55"/>
+            <path d="M-80 430 A250 250 0 0 1 420 430" opacity=".7"/>
+            <path d="M-20 430 A190 190 0 0 1 360 430" opacity=".85"/>
+            <path d="M40 430 A130 130 0 0 1 300 430" opacity="1"/>
+          </g>
+          <path d="M-80 430 A250 250 0 0 1 420 430" fill="none" stroke="#dfa860" stroke-width="1.2" stroke-dasharray="2 7" opacity=".6"/>
+
+          <g opacity=".9">
+            <polygon points="62,96 14,404 120,404" fill="url(#beam)" opacity=".7"/>
+            <polygon points="170,96 112,414 232,414" fill="url(#beam)" opacity=".85"/>
+            <polygon points="278,96 222,404 328,404" fill="url(#beam)" opacity=".65"/>
+          </g>
+
+          <g>
+            <circle cx="62" cy="96" r="22" fill="url(#lampGlow)"/>
+            <circle cx="170" cy="96" r="26" fill="url(#lampGlow)"/>
+            <circle cx="278" cy="96" r="22" fill="url(#lampGlow)"/>
+            <rect x="50" y="88" width="24" height="7" rx="2.5" fill="#b6a897"/>
+            <rect x="157" y="87" width="26" height="8" rx="2.5" fill="#b0a191"/>
+            <rect x="266" y="88" width="24" height="7" rx="2.5" fill="#b6a897"/>
+            <ellipse cx="170" cy="424" rx="120" ry="10" fill="url(#lampGlow)" opacity=".45"/>
+            <line x1="0" y1="430" x2="340" y2="430" stroke="url(#fadeLine)" stroke-width="1"/>
+          </g>
+        </svg>
+        <p class="side-cap">A ceiling, lit from below</p>
+      </aside>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="section-head">
+      <h3>Index of Photographs</h3>
+      <span class="count">29 frames &nbsp;/&nbsp; campus &middot; metro &middot; mall</span>
+    </div>
+    <div class="grid">
+      <a class="card" href="#p01">
+        <div class="frame"><img src="assets/p01_t.jpg" alt="Canopy" loading="lazy"><span class="num">01</span></div>
+        <div class="cap"><span>Canopy</span><u>雨棚</u><em>Campus edge</em></div>
+      </a>
+      <a class="card" href="#p02">
+        <div class="frame"><img src="assets/p02_t.jpg" alt="Cyan Sheet" loading="lazy"><span class="num">02</span></div>
+        <div class="cap"><span>Cyan Sheet</span><u>青色薄板</u><em>Metro exit</em></div>
+      </a>
+      <a class="card" href="#p03">
+        <div class="frame"><img src="assets/p03_t.jpg" alt="Giant Fish Bone" loading="lazy"><span class="num">03</span></div>
+        <div class="cap"><span>Giant Fish Bone</span><u>巨型鱼骨</u><em>Campus</em></div>
+      </a>
+      <a class="card" href="#p04">
+        <div class="frame"><img src="assets/p04_t.jpg" alt="A Classroom Ceiling Full of Equipment" loading="lazy"><span class="num">04</span></div>
+        <div class="cap"><span>A Classroom Ceiling Full of Equipment</span><u>安装了很多设备的教室天花板</u><em>Campus</em></div>
+      </a>
+      <a class="card" href="#p05">
+        <div class="frame"><img src="assets/p05_t.jpg" alt="Six Strips of Sky" loading="lazy"><span class="num">05</span></div>
+        <div class="cap"><span>Six Strips of Sky</span><u>六条天</u><em>Campus</em></div>
+      </a>
+      <a class="card" href="#p06">
+        <div class="frame"><img src="assets/p06_t.jpg" alt="A Techy Ceiling" loading="lazy"><span class="num">06</span></div>
+        <div class="cap"><span>A Techy Ceiling</span><u>科技感天花板</u><em>Campus</em></div>
+      </a>
+      <a class="card" href="#p07">
+        <div class="frame"><img src="assets/p07_t.jpg" alt="Small Moons" loading="lazy"><span class="num">07</span></div>
+        <div class="cap"><span>Small Moons</span><u>小月亮</u><em>Campus</em></div>
+      </a>
+      <a class="card" href="#p08">
+        <div class="frame"><img src="assets/p08_t.jpg" alt="Crumpled Paper" loading="lazy"><span class="num">08</span></div>
+        <div class="cap"><span>Crumpled Paper</span><u>皱巴巴的纸</u><em>Campus</em></div>
+      </a>
+      <a class="card" href="#p09">
+        <div class="frame"><img src="assets/p09_t.jpg" alt="Long Corridor" loading="lazy"><span class="num">09</span></div>
+        <div class="cap"><span>Long Corridor</span><u>长廊</u><em>Campus</em></div>
+      </a>
+      <a class="card" href="#p10">
+        <div class="frame"><img src="assets/p10_t.jpg" alt="Oval" loading="lazy"><span class="num">10</span></div>
+        <div class="cap"><span>Oval</span><u>椭圆</u><em>Metro</em></div>
+      </a>
+      <a class="card" href="#p11">
+        <div class="frame"><img src="assets/p11_t.jpg" alt="Blank" loading="lazy"><span class="num">11</span></div>
+        <div class="cap"><span>Blank</span><u>空白</u><em>Metro</em></div>
+      </a>
+      <a class="card" href="#p12">
+        <div class="frame"><img src="assets/p12_t.jpg" alt="Speed and Passion" loading="lazy"><span class="num">12</span></div>
+        <div class="cap"><span>Speed and Passion</span><u>速度与激情</u><em>Metro</em></div>
+      </a>
+      <a class="card" href="#p13">
+        <div class="frame"><img src="assets/p13_t.jpg" alt="Green Cells" loading="lazy"><span class="num">13</span></div>
+        <div class="cap"><span>Green Cells</span><u>绿色细胞</u><em>Metro</em></div>
+      </a>
+      <a class="card" href="#p14">
+        <div class="frame"><img src="assets/p14_t.jpg" alt="Vertical Lines" loading="lazy"><span class="num">14</span></div>
+        <div class="cap"><span>Vertical Lines</span><u>竖线</u><em>Metro</em></div>
+      </a>
+      <a class="card" href="#p15">
+        <div class="frame"><img src="assets/p15_t.jpg" alt="Mushroom" loading="lazy"><span class="num">15</span></div>
+        <div class="cap"><span>Mushroom</span><u>蘑菇</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p16">
+        <div class="frame"><img src="assets/p16_t.jpg" alt="Faceted Metal" loading="lazy"><span class="num">16</span></div>
+        <div class="cap"><span>Faceted Metal</span><u>折面金属</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p17">
+        <div class="frame"><img src="assets/p17_t.jpg" alt="Mirror" loading="lazy"><span class="num">17</span></div>
+        <div class="cap"><span>Mirror</span><u>镜面</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p18">
+        <div class="frame"><img src="assets/p18_t.jpg" alt="Scattered Light" loading="lazy"><span class="num">18</span></div>
+        <div class="cap"><span>Scattered Light</span><u>散落的光</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p19">
+        <div class="frame"><img src="assets/p19_t.jpg" alt="Triangular Glass Dome" loading="lazy"><span class="num">19</span></div>
+        <div class="cap"><span>Triangular Glass Dome</span><u>三角玻璃穹顶</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p20">
+        <div class="frame"><img src="assets/p20_t.jpg" alt="Fold" loading="lazy"><span class="num">20</span></div>
+        <div class="cap"><span>Fold</span><u>折</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p21">
+        <div class="frame"><img src="assets/p21_t.jpg" alt="Curves" loading="lazy"><span class="num">21</span></div>
+        <div class="cap"><span>Curves</span><u>曲线</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p22">
+        <div class="frame"><img src="assets/p22_t.jpg" alt="Ribbons" loading="lazy"><span class="num">22</span></div>
+        <div class="cap"><span>Ribbons</span><u>带子</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p23">
+        <div class="frame"><img src="assets/p23_t.jpg" alt="Wheel" loading="lazy"><span class="num">23</span></div>
+        <div class="cap"><span>Wheel</span><u>车轮</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p24">
+        <div class="frame"><img src="assets/p24_t.jpg" alt="Scales" loading="lazy"><span class="num">24</span></div>
+        <div class="cap"><span>Scales</span><u>鳞片</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p25">
+        <div class="frame"><img src="assets/p25_t.jpg" alt="Louvres" loading="lazy"><span class="num">25</span></div>
+        <div class="cap"><span>Louvres</span><u>百叶</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p26">
+        <div class="frame"><img src="assets/p26_t.jpg" alt="Neon Rectangles" loading="lazy"><span class="num">26</span></div>
+        <div class="cap"><span>Neon Rectangles</span><u>霓虹矩形</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p27">
+        <div class="frame"><img src="assets/p27_t.jpg" alt="Plain White" loading="lazy"><span class="num">27</span></div>
+        <div class="cap"><span>Plain White</span><u>一片白</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p28">
+        <div class="frame"><img src="assets/p28_t.jpg" alt="Amber" loading="lazy"><span class="num">28</span></div>
+        <div class="cap"><span>Amber</span><u>琥珀</u><em>Mall</em></div>
+      </a>
+      <a class="card" href="#p29">
+        <div class="frame"><img src="assets/p29_t.jpg" alt="A School of Fish" loading="lazy"><span class="num">29</span></div>
+        <div class="cap"><span>A School of Fish</span><u>一群鱼</u><em>Mall</em></div>
+      </a>
+    </div>
+  </div>
+
+  <section class="statement" id="statement">
+    <div class="wrap st-grid">
+      <div>
+        <h3 class="serif">Our perspective<br><i>reshapes what we perceive.</i></h3>
+        <p style="margin-top:22px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#5d6773">Method &mdash; looking up on purpose</p>
+      </div>
+      <div class="st-body">
+        <p>Metro ceilings read as mechanical and strict; the curved domes of malls feel soft and gentle.</p>
+        <p>Seeing is itself an active act. So we might as well change our angle &mdash;</p>
+        <p class="pull serif">the familiar public spaces of the city open a second world of beauty, one we almost never notice.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="account" id="account">
+    <div class="wrap acc-grid">
+      <div class="acc-text">
+        <div class="acc-logo">
+          <img src="assets/logo.png" alt="Project logo">
+          <div><b>Looking Up</b><span>Alien Perspective Project</span></div>
+        </div>
+        <p>This series is posted on a dedicated Xiaohongshu account.</p>
+        <div class="acc-id"><span class="dot"></span>Xiaohongshu &nbsp;/&nbsp; APPinG2026_7558</div>
+      </div>
+      <div class="qr-card">
+        <span class="scan">Scan to follow</span>
+        <img src="assets/qr.png" alt="Xiaohongshu account APPinG2026_7558 QR code">
+        <span class="id">APPinG2026_7558</span>
+        <span class="sid">Xiaohongshu ID &nbsp;42927584009</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap f-in">
+      <img class="mark" src="assets/logo.png" alt="Project logo">
+      <div class="f-txt"><b>Looking Up: City Ceilings from a Stroller&rsquo;s Perspective</b><span>ベビーカーの視点から見上げる、都市の天井</span></div>
+      <div class="f-right">
+        <div class="who"><b>APPinG2026_7558</b>Xiaohongshu</div>
+        <img src="assets/qr.png" alt="Xiaohongshu QR code">
+      </div>
+      <div class="fine">Guangzhou &nbsp;·&nbsp; December 2026 &nbsp;·&nbsp; 29 frames from an ongoing series of 100</div>
+    </div>
+  </footer>
+</div>
+
+  <section class="detail" id="p01">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">01 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p01.jpg" alt="Canopy, 雨棚"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 01 &nbsp;·&nbsp; Campus edge</span>
+          <h2 class="serif">Canopy</h2>
+          <h2 class="zh jp">雨棚</h2>
+          <p class="d-loc">South University Town Bus Stop, Guangzhou</p>
+          <p class="obs">The translucent canopy deepens the colour of the sky.</p>
+          <p class="obs-zh jp">半透明的雨棚把天空的颜色加深了。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>17:37</dd>
+            <dt>Location</dt><dd>South University Town Bus Stop, Guangzhou</dd>
+            <dt>Category</dt><dd>Campus edge</dd>
+          </dl>
+          <div class="pn"><a href="#index"><small>Back</small>Index</a><a href="#p02"><small>Next</small>02</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p02">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">02 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p02.jpg" alt="Cyan Sheet, 青色薄板"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 02 &nbsp;·&nbsp; Metro exit</span>
+          <h2 class="serif">Cyan Sheet</h2>
+          <h2 class="zh jp">青色薄板</h2>
+          <p class="d-loc">E-bike shed outside South University Town Metro Station</p>
+          <p class="obs">This is the canopy over the e-bike parking area. It looks like a cyan lake with a school of fish swimming in it.</p>
+          <p class="obs-zh jp">这是停放电动车的地方的雨棚，好像青色的湖泊里有一群游动的鱼。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>15:52</dd>
+            <dt>Location</dt><dd>E-bike shed outside South University Town Metro Station</dd>
+            <dt>Category</dt><dd>Metro exit</dd>
+          </dl>
+          <div class="pn"><a href="#p01"><small>Previous</small>01</a><a href="#p03"><small>Next</small>03</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p03">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">03 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p03.jpg" alt="Giant Fish Bone, 巨型鱼骨"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 03 &nbsp;·&nbsp; Campus</span>
+          <h2 class="serif">Giant Fish Bone</h2>
+          <h2 class="zh jp">巨型鱼骨</h2>
+          <p class="d-loc">Covered walkway, SCUT University Town Campus</p>
+          <p class="obs">This is the covered bridge on our campus. After dark the edges of the ceiling light up — it looks like a giant fish skeleton.</p>
+          <p class="obs-zh jp">这是我们校园里的天桥雨棚，入夜后，天棚边缘亮起来。好像巨型鱼骨。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.18</dd>
+            <dt>Time</dt><dd>19:20</dd>
+            <dt>Location</dt><dd>Covered walkway, SCUT University Town Campus</dd>
+            <dt>Category</dt><dd>Campus</dd>
+          </dl>
+          <div class="pn"><a href="#p02"><small>Previous</small>02</a><a href="#p04"><small>Next</small>04</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p04">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">04 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p04.jpg" alt="A Classroom Ceiling Full of Equipment, 安装了很多设备的教室天花板"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 04 &nbsp;·&nbsp; Campus</span>
+          <h2 class="serif">A Classroom Ceiling Full of Equipment</h2>
+          <h2 class="zh jp">安装了很多设备的教室天花板</h2>
+          <p class="d-loc">Seminar room, SCUT University Town Campus</p>
+          <p class="obs">Acoustic tiles, light tubes, one air grille, one speaker.</p>
+          <p class="obs-zh jp">吸音板、灯管、一个风口、一个音箱。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>10:00</dd>
+            <dt>Location</dt><dd>Seminar room, SCUT University Town Campus</dd>
+            <dt>Category</dt><dd>Campus</dd>
+          </dl>
+          <div class="pn"><a href="#p03"><small>Previous</small>03</a><a href="#p05"><small>Next</small>05</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p05">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">05 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p05.jpg" alt="Six Strips of Sky, 六条天"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 05 &nbsp;·&nbsp; Campus</span>
+          <h2 class="serif">Six Strips of Sky</h2>
+          <h2 class="zh jp">六条天</h2>
+          <p class="d-loc">No.1 Student Canteen, SCUT</p>
+          <p class="obs">Concrete beams cut the sky into six equal parts.</p>
+          <p class="obs-zh jp">混凝土梁把天空切成六等份。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>11:13</dd>
+            <dt>Location</dt><dd>No.1 Student Canteen, SCUT</dd>
+            <dt>Category</dt><dd>Campus</dd>
+          </dl>
+          <div class="pn"><a href="#p04"><small>Previous</small>04</a><a href="#p06"><small>Next</small>06</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p06">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">06 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p06.jpg" alt="A Techy Ceiling, 科技感天花板"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 06 &nbsp;·&nbsp; Campus</span>
+          <h2 class="serif">A Techy Ceiling</h2>
+          <h2 class="zh jp">科技感天花板</h2>
+          <p class="d-loc">Classroom corridor, SCUT</p>
+          <p class="obs">Pipes, cable trays, a red sprinkler line. I only just realised the pipes outside our studio classroom are all left exposed — it actually looks quite techy.</p>
+          <p class="obs-zh jp">管道、桥架、红色的消防喷淋。才发现专业课教室外的天花板管道都是裸露的，反而很有科技感呢。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>10:30</dd>
+            <dt>Location</dt><dd>Classroom corridor, SCUT</dd>
+            <dt>Category</dt><dd>Campus</dd>
+          </dl>
+          <div class="pn"><a href="#p05"><small>Previous</small>05</a><a href="#p07"><small>Next</small>07</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p07">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">07 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p07.jpg" alt="Small Moons, 小月亮"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 07 &nbsp;·&nbsp; Campus</span>
+          <h2 class="serif">Small Moons</h2>
+          <h2 class="zh jp">小月亮</h2>
+          <p class="d-loc">3rd Floor, No.1 Student Canteen, SCUT</p>
+          <p class="obs">Woven globe lamps hang in a dark grid. Above the lunch queue they feel like countless small moons comforting the people eating. And if you were a baby, would you mistake them for a night sky?</p>
+          <p class="obs-zh jp">深色格栅里挂着一盏盏藤编的球灯。在排队的午餐人流上方，仿佛无数个给食客提供慰藉的小月亮。而如果是婴儿的话，会不会错认成夜空呢。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>11:15</dd>
+            <dt>Location</dt><dd>3rd Floor, No.1 Student Canteen, SCUT</dd>
+            <dt>Category</dt><dd>Campus</dd>
+          </dl>
+          <div class="pn"><a href="#p06"><small>Previous</small>06</a><a href="#p08"><small>Next</small>08</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p08">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">08 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p08.jpg" alt="Crumpled Paper, 皱巴巴的纸"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 08 &nbsp;·&nbsp; Campus</span>
+          <h2 class="serif">Crumpled Paper</h2>
+          <h2 class="zh jp">皱巴巴的纸</h2>
+          <p class="d-loc">Lobby of Building A4, SCUT</p>
+          <p class="obs">The ceiling above the lobby of Building A4 looks like crumpled paper.</p>
+          <p class="obs-zh jp">A4楼大厅上方的天花板好像被揉皱的纸啊。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>11:00</dd>
+            <dt>Location</dt><dd>Lobby of Building A4, SCUT</dd>
+            <dt>Category</dt><dd>Campus</dd>
+          </dl>
+          <div class="pn"><a href="#p07"><small>Previous</small>07</a><a href="#p09"><small>Next</small>09</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p09">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">09 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p09.jpg" alt="Long Corridor, 长廊"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 09 &nbsp;·&nbsp; Campus</span>
+          <h2 class="serif">Long Corridor</h2>
+          <h2 class="zh jp">长廊</h2>
+          <p class="d-loc">Huangong Bridge, SCUT</p>
+          <p class="obs">This is the Huangong Bridge. No decoration at all — it feels very serious.</p>
+          <p class="obs-zh jp">这是华工大桥。没有什么特别的装饰，很严肃的感觉。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>11:10</dd>
+            <dt>Location</dt><dd>Huangong Bridge, SCUT</dd>
+            <dt>Category</dt><dd>Campus</dd>
+          </dl>
+          <div class="pn"><a href="#p08"><small>Previous</small>08</a><a href="#p10"><small>Next</small>10</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p10">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">10 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p10.jpg" alt="Oval, 椭圆"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 10 &nbsp;·&nbsp; Metro</span>
+          <h2 class="serif">Oval</h2>
+          <h2 class="zh jp">椭圆</h2>
+          <p class="d-loc">Fangcun Metro Station</p>
+          <p class="obs">An oval opening, a circle of gold trim, dense small lights. Like stars reflected on a lake; the black-and-white part beside it might be the woods at night.</p>
+          <p class="obs-zh jp">一个椭圆开口、一圈金色收边、撒着密集小灯。好像星星倒映在湖面上，旁边黑白相间的是夜里的树林吧。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.18</dd>
+            <dt>Time</dt><dd>17:00</dd>
+            <dt>Location</dt><dd>Fangcun Metro Station</dd>
+            <dt>Category</dt><dd>Metro</dd>
+          </dl>
+          <div class="pn"><a href="#p09"><small>Previous</small>09</a><a href="#p11"><small>Next</small>11</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p11">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">11 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p11.jpg" alt="Blank, 空白"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 11 &nbsp;·&nbsp; Metro</span>
+          <h2 class="serif">Blank</h2>
+          <h2 class="zh jp">空白</h2>
+          <p class="d-loc">South University Town Metro Station</p>
+          <p class="obs">Very empty, very solemn. This is the ceiling above one of the escalators at South University Town Metro Station.</p>
+          <p class="obs-zh jp">给人很空旷很庄严的感觉。这是大学城南地铁站的一段电梯上方的天花板。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.18</dd>
+            <dt>Time</dt><dd>15:00</dd>
+            <dt>Location</dt><dd>South University Town Metro Station</dd>
+            <dt>Category</dt><dd>Metro</dd>
+          </dl>
+          <div class="pn"><a href="#p10"><small>Previous</small>10</a><a href="#p12"><small>Next</small>12</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p12">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">12 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p12.jpg" alt="Speed and Passion, 速度与激情"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 12 &nbsp;·&nbsp; Metro</span>
+          <h2 class="serif">Speed and Passion</h2>
+          <h2 class="zh jp">速度与激情</h2>
+          <p class="d-loc">South University Town Metro Station</p>
+          <p class="obs">South University Town Metro Station.</p>
+          <p class="obs-zh jp">大学城南地铁站。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.18</dd>
+            <dt>Time</dt><dd>15:03</dd>
+            <dt>Location</dt><dd>South University Town Metro Station</dd>
+            <dt>Category</dt><dd>Metro</dd>
+          </dl>
+          <div class="pn"><a href="#p11"><small>Previous</small>11</a><a href="#p13"><small>Next</small>13</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p13">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">13 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p13.jpg" alt="Green Cells, 绿色细胞"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 13 &nbsp;·&nbsp; Metro</span>
+          <h2 class="serif">Green Cells</h2>
+          <h2 class="zh jp">绿色细胞</h2>
+          <p class="d-loc">Nancun Wanbo Metro Station</p>
+          <p class="obs">A hexagonal space frame spreads under the glass roof like plant tissue growing.</p>
+          <p class="obs-zh jp">六边形网架在玻璃顶下铺开，像植物组织在生长。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>16:00</dd>
+            <dt>Location</dt><dd>Nancun Wanbo Metro Station</dd>
+            <dt>Category</dt><dd>Metro</dd>
+          </dl>
+          <div class="pn"><a href="#p12"><small>Previous</small>12</a><a href="#p14"><small>Next</small>14</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p14">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">14 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p14.jpg" alt="Vertical Lines, 竖线"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 14 &nbsp;·&nbsp; Metro</span>
+          <h2 class="serif">Vertical Lines</h2>
+          <h2 class="zh jp">竖线</h2>
+          <p class="d-loc">Nancun Wanbo Metro Station</p>
+          <p class="obs">Like a grove of white poplars.</p>
+          <p class="obs-zh jp">像白杨树林。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>15:58</dd>
+            <dt>Location</dt><dd>Nancun Wanbo Metro Station</dd>
+            <dt>Category</dt><dd>Metro</dd>
+          </dl>
+          <div class="pn"><a href="#p13"><small>Previous</small>13</a><a href="#p15"><small>Next</small>15</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p15">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">15 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p15.jpg" alt="Mushroom, 蘑菇"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 15 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Mushroom</h2>
+          <h2 class="zh jp">蘑菇</h2>
+          <p class="d-loc">Panyu Wanda Plaza</p>
+          <p class="obs">This is the ceiling of a seating area for guests in Panyu Wanda Plaza. The mushroom shape is so cute.</p>
+          <p class="obs-zh jp">这是番禺万达广场一个客人的休息区天花板，蘑菇形状好可爱。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>16:15</dd>
+            <dt>Location</dt><dd>Panyu Wanda Plaza</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p14"><small>Previous</small>14</a><a href="#p16"><small>Next</small>16</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p16">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">16 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p16.jpg" alt="Faceted Metal, 折面金属"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 16 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Faceted Metal</h2>
+          <h2 class="zh jp">折面金属</h2>
+          <p class="d-loc">Outdoor platform, Baetan MixC</p>
+          <p class="obs">Like a very slow, very heavy wave.</p>
+          <p class="obs-zh jp">像一道很慢、很重的浪。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.18</dd>
+            <dt>Time</dt><dd>17:10</dd>
+            <dt>Location</dt><dd>Outdoor platform, Baetan MixC</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p15"><small>Previous</small>15</a><a href="#p17"><small>Next</small>17</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p17">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">17 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p17.jpg" alt="Mirror, 镜面"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 17 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Mirror</h2>
+          <h2 class="zh jp">镜面</h2>
+          <p class="d-loc">Underground plaza, Baetan MixC</p>
+          <p class="obs">The polished ceiling turns the plaza upside down. People, plants and tables all hang above their own heads.</p>
+          <p class="obs-zh jp">抛光顶面把广场翻了过来。人、绿植、桌椅都倒挂在自己头顶。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.18</dd>
+            <dt>Time</dt><dd>17:22</dd>
+            <dt>Location</dt><dd>Underground plaza, Baetan MixC</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p16"><small>Previous</small>16</a><a href="#p18"><small>Next</small>18</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p18">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">18 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p18.jpg" alt="Scattered Light, 散落的光"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 18 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Scattered Light</h2>
+          <h2 class="zh jp">散落的光</h2>
+          <p class="d-loc">Baetan MixC</p>
+          <p class="obs">The black geometry feels orderly, almost cold. But the yellow light adds some warmth.</p>
+          <p class="obs-zh jp">黑色的几何形状给人很有秩序、甚至有点冷酷的感觉。但是黄色的灯光又增添了一些温暖。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.18</dd>
+            <dt>Time</dt><dd>17:17</dd>
+            <dt>Location</dt><dd>Baetan MixC</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p17"><small>Previous</small>17</a><a href="#p19"><small>Next</small>19</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p19">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">19 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p19.jpg" alt="Triangular Glass Dome, 三角玻璃穹顶"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 19 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Triangular Glass Dome</h2>
+          <h2 class="zh jp">三角玻璃穹顶</h2>
+          <p class="d-loc">Baetan MixC</p>
+          <p class="obs">The sky is cut into fragments — and it also looks like the compound eye of a giant insect.</p>
+          <p class="obs-zh jp">天空被切成碎片，同时也像一只巨大的昆虫复眼。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.18</dd>
+            <dt>Time</dt><dd>17:15</dd>
+            <dt>Location</dt><dd>Baetan MixC</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p18"><small>Previous</small>18</a><a href="#p20"><small>Next</small>20</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p20">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">20 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p20.jpg" alt="Fold, 折"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 20 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Fold</h2>
+          <h2 class="zh jp">折</h2>
+          <p class="d-loc">Baetan MixC</p>
+          <p class="obs">The beauty comes from the folded sense of space.</p>
+          <p class="obs-zh jp">美感来自于折叠的空间感。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.18</dd>
+            <dt>Time</dt><dd>17:07</dd>
+            <dt>Location</dt><dd>Baetan MixC</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p19"><small>Previous</small>19</a><a href="#p21"><small>Next</small>21</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p21">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">21 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p21.jpg" alt="Curves, 曲线"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 21 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Curves</h2>
+          <h2 class="zh jp">曲线</h2>
+          <p class="d-loc">Entrance, Panyu Wanda Plaza</p>
+          <p class="obs">A beautiful arc.</p>
+          <p class="obs-zh jp">漂亮的弧线。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>17:06</dd>
+            <dt>Location</dt><dd>Entrance, Panyu Wanda Plaza</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p20"><small>Previous</small>20</a><a href="#p22"><small>Next</small>22</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p22">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">22 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p22.jpg" alt="Ribbons, 带子"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 22 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Ribbons</h2>
+          <h2 class="zh jp">带子</h2>
+          <p class="d-loc">Panyu Tianhe City</p>
+          <p class="obs">White ribbons loop and cross.</p>
+          <p class="obs-zh jp">白带子绕圈、交叉。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>16:53</dd>
+            <dt>Location</dt><dd>Panyu Tianhe City</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p21"><small>Previous</small>21</a><a href="#p23"><small>Next</small>23</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p23">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">23 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p23.jpg" alt="Wheel, 车轮"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 23 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Wheel</h2>
+          <h2 class="zh jp">车轮</h2>
+          <p class="d-loc">Atrium, Panyu Wanda Plaza</p>
+          <p class="obs">A giant transparent wheel.</p>
+          <p class="obs-zh jp">一个巨大的透明车轮。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>16:49</dd>
+            <dt>Location</dt><dd>Atrium, Panyu Wanda Plaza</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p22"><small>Previous</small>22</a><a href="#p24"><small>Next</small>24</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p24">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">24 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p24.jpg" alt="Scales, 鳞片"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 24 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Scales</h2>
+          <h2 class="zh jp">鳞片</h2>
+          <p class="d-loc">Panyu Wanda Plaza</p>
+          <p class="obs">Like transparent fish scales.</p>
+          <p class="obs-zh jp">像是透明鱼鳞。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>16:51</dd>
+            <dt>Location</dt><dd>Panyu Wanda Plaza</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p23"><small>Previous</small>23</a><a href="#p25"><small>Next</small>25</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p25">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">25 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p25.jpg" alt="Louvres, 百叶"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 25 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Louvres</h2>
+          <h2 class="zh jp">百叶</h2>
+          <p class="d-loc">Panyu Wanda Plaza</p>
+          <p class="obs">Quite aggressive. Also a bit like a blind.</p>
+          <p class="obs-zh jp">很有攻击性。也有点像百叶窗。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>16:42</dd>
+            <dt>Location</dt><dd>Panyu Wanda Plaza</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p24"><small>Previous</small>24</a><a href="#p26"><small>Next</small>26</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p26">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">26 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p26.jpg" alt="Neon Rectangles, 霓虹矩形"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 26 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Neon Rectangles</h2>
+          <h2 class="zh jp">霓虹矩形</h2>
+          <p class="d-loc">Sanfu Store, Panyu Wanda Plaza</p>
+          <p class="obs">Sanfu Store.</p>
+          <p class="obs-zh jp">三福店。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>16:47</dd>
+            <dt>Location</dt><dd>Sanfu Store, Panyu Wanda Plaza</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p25"><small>Previous</small>25</a><a href="#p27"><small>Next</small>27</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p27">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">27 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p27.jpg" alt="Plain White, 一片白"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 27 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Plain White</h2>
+          <h2 class="zh jp">一片白</h2>
+          <p class="d-loc">Panyu Tianhe City</p>
+          <p class="obs">Very quiet — only a single arc sweeps the edge, like a meteor across an empty night sky.</p>
+          <p class="obs-zh jp">很安静，只有边缘一点弧线划过，像流星在空旷的夜空。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>16:14</dd>
+            <dt>Location</dt><dd>Panyu Tianhe City</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p26"><small>Previous</small>26</a><a href="#p28"><small>Next</small>28</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p28">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">28 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p28.jpg" alt="Amber, 琥珀"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 28 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">Amber</h2>
+          <h2 class="zh jp">琥珀</h2>
+          <p class="d-loc">Youhe Bakery, Panyu Wanda Plaza</p>
+          <p class="obs">Triangular coffers glow warm above a bakery counter.</p>
+          <p class="obs-zh jp">三角格子在一片面包店柜台上方发暖光。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>16:55</dd>
+            <dt>Location</dt><dd>Youhe Bakery, Panyu Wanda Plaza</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p27"><small>Previous</small>27</a><a href="#p29"><small>Next</small>29</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="detail" id="p29">
+    <div class="wrap">
+      <div class="d-top"><a href="#index">&larr; Index</a><span class="sp">29 / 29</span></div>
+      <div class="d-body">
+        <figure class="d-img"><img src="assets/p29.jpg" alt="A School of Fish, 一群鱼"></figure>
+        <div class="d-txt">
+          <span class="d-no">No. 29 &nbsp;·&nbsp; Mall</span>
+          <h2 class="serif">A School of Fish</h2>
+          <h2 class="zh jp">一群鱼</h2>
+          <p class="d-loc">Panyu Tianhe City</p>
+          <p class="obs">Gradient-coloured fish hang on fine cables and turn slowly.</p>
+          <p class="obs-zh jp">渐变色的鱼吊在细索上慢慢旋转。</p>
+          <hr>
+          <dl class="dl">
+            <dt>Date</dt><dd>2026.12.17</dd>
+            <dt>Time</dt><dd>16:36</dd>
+            <dt>Location</dt><dd>Panyu Tianhe City</dd>
+            <dt>Category</dt><dd>Mall</dd>
+          </dl>
+          <div class="pn"><a href="#p28"><small>Previous</small>28</a><a href="#index"><small>Close</small>Index</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+(function () {
+  var views = document.querySelectorAll('.view');
+  var details = document.querySelectorAll('.detail');
+
+  function hideAll() {
+    views.forEach(function (v) { v.classList.remove('on'); });
+    details.forEach(function (d) { d.classList.remove('on'); });
+  }
+
+  function route() {
+    var h = (location.hash || '#index').slice(1);
+    var m = /^p(\d\d)$/.exec(h);
+    if (m && document.getElementById(h)) {
+      hideAll();
+      document.getElementById(h).classList.add('on');
+      window.scrollTo(0, 0);
+      setTimeout(function () { window.scrollTo(0, 0); }, 60);
+      return;
+    }
+    hideAll();
+    document.getElementById('index').classList.add('on');
+    if (h === 'statement' || h === 'account') {
+      requestAnimationFrame(function () {
+        var el = document.getElementById(h);
+        window.scrollTo({ top: el.offsetTop - 60, behavior: 'smooth' });
+      });
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }
+
+  window.addEventListener('hashchange', route);
+  route();
+
+  document.addEventListener('keydown', function (e) {
+    var m = /^p(\d\d)$/.exec((location.hash || '').slice(1));
+    if (!m) return;
+    var n = parseInt(m[1], 10);
+    if (e.key === 'ArrowRight' && n < 29) location.hash = '#p' + String(n + 1).padStart(2, '0');
+    if (e.key === 'ArrowLeft' && n > 1) location.hash = '#p' + String(n - 1).padStart(2, '0');
+    if (e.key === 'Escape') location.hash = '#index';
+  });
+})();
+</script>
+</body>
+</html>
